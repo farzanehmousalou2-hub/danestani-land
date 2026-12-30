@@ -1,1 +1,224 @@
 
+
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>دانستنی‌لند | دنیای شگفتی‌ها</title>
+
+<style>
+* {
+  box-sizing: border-box;
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  font-family: Tahoma, sans-serif;
+  background: #090d1c;
+  color: white;
+}
+
+header {
+  background: #11182d;
+  padding: 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 15px;
+}
+
+.logo {
+  color: #a78bfa;
+  font-size: 25px;
+  font-weight: bold;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  margin: 8px;
+  font-size: 14px;
+}
+
+nav a:hover {
+  color: #a78bfa;
+}
+
+.hero {
+  text-align: center;
+  padding: 90px 20px;
+  background: linear-gradient(135deg,#312e81,#111827,#581c87);
+}
+
+.hero h1 {
+  font-size: 36px;
+  color: #ddd6fe;
+}
+
+.hero p {
+  line-height: 2;
+  color: #ddd;
+}
+
+.btn {
+  display: inline-block;
+  background: #8b5cf6;
+  color: white;
+  padding: 14px 25px;
+  border-radius: 12px;
+  text-decoration: none;
+  margin-top: 15px;
+}
+
+section {
+  padding: 45px 7%;
+}
+
+section h2 {
+  color: #c4b5fd;
+  margin-bottom: 25px;
+}
+
+.cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit,minmax(220px,1fr));
+  gap: 20px;
+}
+
+.card {
+  background: #171f38;
+  border: 1px solid #343e60;
+  padding: 25px;
+  border-radius: 18px;
+  transition: .3s;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  border-color: #a78bfa;
+}
+
+.card .emoji {
+  font-size: 40px;
+}
+
+.card h3 {
+  color: #c4b5fd;
+}
+
+.card p {
+  color: #cbd5e1;
+  line-height: 2;
+}
+
+footer {
+  text-align: center;
+  padding: 30px;
+  background: #11182d;
+  color: #aaa;
+  line-height: 2;
+}
+
+@media(max-width:600px) {
+  .hero h1 {
+    font-size: 27px;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <div class="logo">🌌 دانستنی‌لند</div>
+
+  <nav>
+    <a href="#science">علم</a>
+    <a href="#football">فوتبال</a>
+    <a href="#tech">تکنولوژی</a>
+  </nav>
+</header>
+
+<div class="hero">
+  <h1>به دانستنی‌لند خوش آمدید! 🚀</h1>
+  <p>
+    اینجا دنیایی از شگفتی‌ها، علم، فوتبال و تکنولوژی منتظر توست.
+    <br>
+    هر روز چیز جدیدی یاد بگیر!
+  </p>
+  <a class="btn" href="#science">شروع ماجراجویی</a>
+</div>
+
+<section id="science">
+  <h2>🔬 دنیای علم و دانستنی‌ها</h2>
+
+  <div class="cards">
+    <div class="card">
+      <div class="emoji">🌌</div>
+      <h3>رازهای فضا</h3>
+      <p>با کهکشان‌ها، سیاه‌چاله‌ها و رازهای عجیب جهان آشنا شو.</p>
+    </div>
+
+    <div class="card">
+      <div class="emoji">🧬</div>
+      <h3>بدن انسان</h3>
+      <p>بدن انسان چطور کار می‌کند؟ رازهای شگفت‌انگیز آن را کشف کن.</p>
+    </div>
+
+    <div class="card">
+      <div class="emoji">🦁</div>
+      <h3>حیات وحش</h3>
+      <p>با حیوانات عجیب و شگفتی‌های طبیعت آشنا شو.</p>
+    </div>
+  </div>
+</section>
+
+<section id="football">
+  <h2>⚽ دنیای فوتبال</h2>
+
+  <div class="cards">
+    <div class="card">
+      <div class="emoji">🏆</div>
+      <h3>ستاره‌های فوتبال</h3>
+      <p>با داستان زندگی و افتخارات ستاره‌های بزرگ فوتبال آشنا شو.</p>
+    </div>
+
+    <div class="card">
+      <div class="emoji">🥅</div>
+      <h3>حقایق فوتبالی</h3>
+      <p>دانستنی‌های جالب و اتفاقات عجیب دنیای فوتبال.</p>
+    </div>
+  </div>
+</section>
+
+<section id="tech">
+  <h2>🤖 تکنولوژی و هوش مصنوعی</h2>
+
+  <div class="cards">
+    <div class="card">
+      <div class="emoji">🤖</div>
+      <h3>هوش مصنوعی</h3>
+      <p>با فناوری‌هایی آشنا شو که آینده دنیا را تغییر می‌دهند.</p>
+    </div>
+
+    <div class="card">
+      <div class="emoji">💻</div>
+      <h3>دنیای فناوری</h3>
+      <p>از اختراعات جدید تا عجیب‌ترین تکنولوژی‌های جهان.</p>
+    </div>
+  </div>
+</section>
+
+<footer>
+  🌌 دانستنی‌لند؛ دنیای شگفتی‌ها
+  <br>
+  ساخته شده با ❤️
+  <br>
+  © 2026 Danestani Land
+</footer>
+
+</body>
+</html>
